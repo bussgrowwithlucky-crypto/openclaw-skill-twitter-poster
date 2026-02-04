@@ -1,0 +1,9 @@
+{
+  "name": "twitter-poster",
+  "version": "1.0.0",
+  "description": "Post tweets without API key using browser automation",
+  "settings": {
+    "enabled": true,
+    "debug": false
+  }
+}
